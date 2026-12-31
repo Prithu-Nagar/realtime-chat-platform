@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+chat.db
+test_chat.db
+.pytest_cache/
+.ruff_cache/
+dist/
+build/

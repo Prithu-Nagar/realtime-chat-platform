@@ -1,0 +1,13 @@
+# Docker ignore file for realtime-chat-platform
+.env
+**/*.pyc
+__pycache__/
+*.sqlite3
+*.db
+.pytest_cache/
+.hg/
+.git/
+.gitignore
+Dockerfile
+README.md
+docker-compose.yml

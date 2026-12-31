@@ -1,0 +1,9 @@
+[lint]
+select = ["E", "F", "W", "B", "RET", "UP", "I", "PLR"]
+ignore = ["BLE001", "S110", "SIM117", "RUF059", "PLR0912", "PLR0915", "PLR2004"]
+
+[lint.per-file-ignores]
+"tests/*" = ["B008", "B011", "E402"]
+
+[lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends"]
